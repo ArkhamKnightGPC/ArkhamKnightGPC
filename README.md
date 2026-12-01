@@ -76,7 +76,7 @@ ___
 ### 📓 Engineering Thesis Project at the University of São Paulo
 
 - ### [Engineering Thesis Monograph](https://github.com/ArkhamKnightGPC/engineering-thesis-monograph)
-**Title: Designing a Loosely-Coupled SHA-3 Coprocessor and Applications to Post-Quantum Digital Signatures**
+**Title: Design of a Loosely-Coupled SHA-3 Coprocessor in a RISC-V SoC for the CROSS Post-Quantum Signature Scheme**
 
 LaTeX project for the monograph of my engineering thesis project at the University of São Paulo. The primary objective of this work is to design, implement, and evaluate LOCO-SHA3: a LOosely-COupled data-stream coprocessor for the hash and extendable-output functions from the SHA-3 standard. For FPGA experiments, a 32-bit RISC-V System-on-Chip(SoC) integrating the LOCO-SHA3 accelerator called LOCO-SoC was developed. The hardware-accelerated implementations developed for the experiments targeted Post-Quantum signature schemes CROSS and SLH-DSA, where profiling identified SHA-3 functions as the main computational bottleneck.
 
