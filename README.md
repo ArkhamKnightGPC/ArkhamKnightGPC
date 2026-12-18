@@ -33,7 +33,6 @@ And please consider checking out my personal website at [arkhamknightgpc.github.
    - [PCS3838: Artificial Intelligence](#pcs3838-artificial-intelligence)
    - [PCS3838(Project): Text Classification With Transformers](#pcs3838-project-text-classification-with-transformers)
    - [PCS3858: Embedded Systems Laboratory](#pcs3858-embedded-systems-laboratory)
-   - [PoliLEGv8 Processor](#polilegv8-processor)
    - [Digital Systems Lab II Project: Security System](#digital-systems-lab-II-project-security-system)
    - [Digital Systems Lab I Project: Simon Memory Game](#digital-systems-lab-I-project-simon-memory-game)
    - [KBD-ARM-Versatile](#kbd-arm-versatile)
@@ -63,7 +62,6 @@ And please consider checking out my personal website at [arkhamknightgpc.github.
    - [Polytechnique Tronc Commun](#polytechnique-tronc-commun)
 4. [Miscellaneous](#miscellaneous)
    - [HOST AI Hardware Attack Challenge 2026](#host-ai-hardware-attack-challenge-2026)
-   - [Pipelined Multi Core MIPS Machine](#pipelined-multi-core-mips-machine)
    - [EPUSP-LaTeX](#epusp-latex)
    - [IP Paris Swarm Rescue Competition](#ip-paris-swarm-rescue-competition)
    - [IP Tracker](#ip-tracker)
@@ -105,9 +103,6 @@ Binary text classification assignment on the ToxiFrench dataset.
 
 - ### [PCS3858: Embedded Systems Laboratory](https://github.com/ArkhamKnightGPC/PCS3858-EmbeddedSystemsLab)
 Open electronics group project for the course PCS 3858: Embedded Systems Laboratory at the University of São Paulo. The project consists of a biometric monitoring system with ESP32 based modular wearable sensor modules and a Rasperry Pi 3B+ based central monitoring dashboard. Wireless communication of the sensor data collected at the ESP32 based sensor nodes is transmitted via MQTT to a Mosquitto broker hosted at the Raspberry Pi.
-
-- ### [PoliLEGv8 Processor](https://github.com/ArkhamKnightGPC/PoliLEGv8-Processor)
-SystemVerilog implementation for the PoliLEGv8 processor presented in Digital Systems Design course at the University of São Paulo.
 
 - ### [Digital Systems Lab II Project: Security System](https://github.com/ArkhamKnightGPC/sistema-seguranca)
 Group project for the Digital Systems Lab II course at University of São Paulo. VHDL project for a security system using an ultrasonic sensor and a servo motor. Can be controlled using a Processing application through MQTT messaging.
@@ -191,9 +186,6 @@ Some homework assignments for first year courses in maths and physics at École 
 
 - ### [HOST AI Hardware Attack Challenge 2026](https://github.com/ArkhamKnightGPC/AHA_Challenge_2026)
 AI Hardware Attack Challenge for inserting and detecting hardware trojans using LLMs. The competition is a satellite event of IEEE HOST 2026.
-
-- ### [Pipelined Multi Core MIPS Machine](https://github.com/ArkhamKnightGPC/Pipelined-Multi-Core-MIPS-Machine)
-Study repository for the book *A Pipelined Multi-Core MIPS Machine* by Mikhail Kovalev, Silvia M. Müller, and Wolfgang J. Paul with a SystemVerilog implementation of the design proposed in the text.
 
 - ### [EPUSP-LaTeX](https://github.com/ArkhamKnightGPC/EPUSP-LaTeX)
 Unofficial LaTeX package for documents and presentations for EPUSP (Escola Politécnica da Universidade de São Paulo).
