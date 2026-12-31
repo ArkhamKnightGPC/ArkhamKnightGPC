@@ -33,6 +33,7 @@ And please consider checking out my personal website at [arkhamknightgpc.github.
    - [PCS3838: Artificial Intelligence](#pcs3838-artificial-intelligence)
    - [PCS3838(Project): Text Classification With Transformers](#pcs3838-project-text-classification-with-transformers)
    - [PCS3858: Embedded Systems Laboratory](#pcs3858-embedded-systems-laboratory)
+   - [RV32I Core in SystemVerilog](#rv32i-core-in-systemverilog)
    - [Digital Systems Lab II Project: Security System](#digital-systems-lab-II-project-security-system)
    - [Digital Systems Lab I Project: Simon Memory Game](#digital-systems-lab-I-project-simon-memory-game)
    - [KBD-ARM-Versatile](#kbd-arm-versatile)
@@ -103,6 +104,9 @@ Binary text classification assignment on the ToxiFrench dataset.
 
 - ### [PCS3858: Embedded Systems Laboratory](https://github.com/ArkhamKnightGPC/PCS3858-EmbeddedSystemsLab)
 Open electronics group project for the course PCS 3858: Embedded Systems Laboratory at the University of São Paulo. The project consists of a biometric monitoring system with ESP32 based modular wearable sensor modules and a Rasperry Pi 3B+ based central monitoring dashboard. Wireless communication of the sensor data collected at the ESP32 based sensor nodes is transmitted via MQTT to a Mosquitto broker hosted at the Raspberry Pi.
+
+- ### [RV32I Core in SystemVerilog](https://github.com/ArkhamKnightGPC/RV32I-core-sv)
+SystemVerilog implementation of a 32-bit RISC-V (RV32I) CPU based on Harris & Harris (Digital Design and Computer Architecture: RISC-V Edition). Three different microarchitectures are implemented: single-cycle, multi-cycle and 5-stage pipelined. To verify each microarchitecture, cocotb testbenches are provided using the Spike RISC-V ISA simulator is used as a golden model for functional verification.
 
 - ### [Digital Systems Lab II Project: Security System](https://github.com/ArkhamKnightGPC/sistema-seguranca)
 Group project for the Digital Systems Lab II course at University of São Paulo. VHDL project for a security system using an ultrasonic sensor and a servo motor. Can be controlled using a Processing application through MQTT messaging.
